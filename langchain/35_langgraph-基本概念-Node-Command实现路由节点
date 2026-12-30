@@ -1,0 +1,59 @@
+from typing import TypedDict, Literal
+from langgraph.constants import START, END
+from langgraph.graph import StateGraph
+from langgraph.types import Command
+
+
+# =================1. 定义State数据结构================
+class RouteState(TypedDict):
+    score: int
+    result: str
+
+
+# =================2. Node: 定义处理逻辑=================
+# scorer节点自己负责路由，需要Command+字面量的方式声明返回值类型
+def scorer(state: RouteState) -> Command[Literal["pass", "fail"]]:
+    # 获取用户分数
+    score = int(input("请输入分数:"))
+
+    # 判断下个节点
+    goto = "fail"
+    if score >= 60:
+        goto = "pass"
+    else:
+        goto = "fail"
+
+    # 返回数据做两件事：1. 返回下一节点名称，2. 更新state
+    return Command(
+        update={  # 更新state
+            "score": score,
+        },
+        goto=goto,  # 返回下一节点名称
+    )
+
+
+def pass_node(state: RouteState):
+    return {"result": "恭喜，考试通过！"}
+
+
+def fail_node(state: RouteState):
+    return {"result": "Sorry, 考试不通过"}
+
+
+# ===================4. 创建Graph===================
+
+builder = StateGraph(RouteState)  # 1.创建Graph
+# 2.添加节点
+builder.add_node("scorer", scorer)  # 打分节点
+builder.add_node("pass", pass_node)  # 失败节点
+builder.add_node("fail", fail_node)  # 成功节点
+# 3.添加Edge
+builder.add_edge(START, "scorer")  # start -> scorer
+builder.add_edge("pass", END)  # pass -> end
+builder.add_edge("fail", END)  # fail -> end
+condition_graph = builder.compile()
+
+
+# =================5.调用Graph，传入默认State值=================
+result = condition_graph.invoke({"score": 0, "result": ""})
+print(result)

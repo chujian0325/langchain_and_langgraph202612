@@ -1,0 +1,67 @@
+{
+  // 指定解释器：你全局安装 langchain/langgraph 的那个 Python
+  "python.defaultInterpreterPath": "/usr/local/bin/python3.15",
+
+  // 敲代码时自动补全 + 自动插入 import
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.indexing": true,
+
+  // 让 Pylance 深度索引这些包，才能补全到子模块里的类/函数
+  "python.analysis.packageIndexDepths": [
+    // LangChain 全家桶
+    { "name": "langchain", "depth": 5, "includeAllSymbols": true },
+    { "name": "langchain_core", "depth": 5, "includeAllSymbols": true },
+    { "name": "langchain_openai", "depth": 3, "includeAllSymbols": true },
+    { "name": "langchain_ollama", "depth": 3, "includeAllSymbols": true },
+    { "name": "langchain_mcp_adapters", "depth": 3, "includeAllSymbols": true },
+    { "name": "langchain_agentsearch", "depth": 3, "includeAllSymbols": true },
+    // langchain_community 太大，只浅索引，避免拖慢首次索引
+    { "name": "langchain_community", "depth": 2, "includeAllSymbols": false },
+
+    // LangGraph：图构建、预置 Agent、各类 checkpointer
+    { "name": "langgraph", "depth": 5, "includeAllSymbols": true },
+    { "name": "langgraph_sdk", "depth": 4, "includeAllSymbols": true },
+    { "name": "langgraph_checkpoint", "depth": 4, "includeAllSymbols": true },
+    { "name": "langgraph_checkpoint_sqlite", "depth": 4, "includeAllSymbols": true },
+    { "name": "langgraph_checkpoint_postgres", "depth": 3, "includeAllSymbols": true },
+    { "name": "langgraph_prebuilt", "depth": 3, "includeAllSymbols": true }
+  ],
+
+  // 当前项目根目录加入搜索路径，让 app.xxx 这种包导入能被识别
+  "python.analysis.extraPaths": ["."],
+  "python.analysis.autoSearchPaths": true,
+
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.variableTypes": false,
+  "python.analysis.completeFunctionParens": true,
+
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+  "editor.suggestSelection": "first",
+  "editor.wordBasedSuggestions": "off",
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+
+  // ===== 代码格式化：Ruff（你已装 charliermarsh.ruff 扩展，无需再装别的）=====
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true, // 保存即格式化
+    "editor.codeActionsOnSave": {
+      // 保存时顺手修 import 顺序、删无用 import、修可自动修的 lint
+      "source.organizeImports.ruff": "explicit",
+      "source.fixAll.ruff": "explicit"
+    }
+  },
+  // 需要改行宽在这里调（默认 88，习惯 100 就改成 100）
+  "ruff.lineLength": 100,
+
+  // ===== 让编辑器自己保证缩进，从源头避免 IndentationError =====
+  "editor.autoIndent": "full", // 回车后自动跟随上一行缩进（for/if/def 后按回车自动进一级）
+  "editor.autoIndentOnPaste": true, // 粘贴代码时按上下文重新对齐缩进
+  "editor.insertSpaces": true, // 用空格，不用 Tab
+  "editor.tabSize": 4, // 一次 Tab = 4 个空格
+  "editor.detectIndentation": false // 关闭"自动探测"，防止被旧文件带成 2 空格/Tab 混合
+}

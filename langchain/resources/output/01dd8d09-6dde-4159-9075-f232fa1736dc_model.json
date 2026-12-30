@@ -1,0 +1,2825 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.058,
+                0.018,
+                0.232,
+                0.05
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.678,
+                0.028,
+                0.941,
+                0.045
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "doc_title",
+            "bbox": [
+                0.053,
+                0.084,
+                0.431,
+                0.115
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.896,
+                0.089,
+                0.984,
+                0.108
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "doc_title",
+            "bbox": [
+                0.051,
+                0.119,
+                0.707,
+                0.147
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.053,
+                0.182,
+                0.155,
+                0.202
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.051,
+                0.206,
+                0.608,
+                0.313
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.323,
+                0.607,
+                0.42
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.051,
+                0.42,
+                0.607,
+                0.5
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.051,
+                0.501,
+                0.608,
+                0.648
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.051,
+                0.649,
+                0.608,
+                0.743
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.053,
+                0.744,
+                0.542,
+                0.76
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.052,
+                0.768,
+                0.608,
+                0.903
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>盈利预测和财务指标</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td><td>2028E</td></tr><tr><td>营业收入(百万元)</td><td>174,144</td><td>172,054</td><td>178,496</td><td>188,235</td><td>202,916</td></tr><tr><td><eq>\\left( {+/ - \\% }\\right)</eq></td><td>15.7%</td><td>-1.2%</td><td>3.7%</td><td>5.5%</td><td>7.8%</td></tr><tr><td>净利润(百万元)</td><td>86228</td><td>82320</td><td>83979</td><td>89481</td><td>97659</td></tr><tr><td><eq>\\left( {+/ - \\% }\\right)</eq></td><td>15.4%</td><td>-4.5%</td><td>2.0%</td><td>6.6%</td><td>9.1%</td></tr><tr><td>每股收益(元)</td><td>68.64</td><td>65.74</td><td>67.06</td><td>71.46</td><td>77.99</td></tr><tr><td>EBIT Margin</td><td>67.9%</td><td>66.3%</td><td>64.3%</td><td>64.4%</td><td>65.1%</td></tr><tr><td>净资产收益率(ROE)</td><td>37.0%</td><td>33.6%</td><td>32.1%</td><td>32.0%</td><td>33.2%</td></tr><tr><td>市盈率(PE)</td><td>21.2</td><td>22.2</td><td>21.7</td><td>20.4</td><td>18.7</td></tr><tr><td>EV/EBITDA</td><td>15.7</td><td>16.1</td><td>16.0</td><td>15.2</td><td>14.0</td></tr><tr><td>市净率(PB)</td><td>7.86</td><td>7.47</td><td>6.99</td><td>6.54</td><td>6.21</td></tr></table>"
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.055,
+                0.906,
+                0.269,
+                0.917
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.425,
+                0.906,
+                0.606,
+                0.917
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.635,
+                0.185,
+                0.802,
+                0.203
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.207,
+                0.781,
+                0.224
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.228,
+                0.758,
+                0.243
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.787,
+                0.228,
+                0.909,
+                0.242
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.787,
+                0.241,
+                0.87,
+                0.253
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.252,
+                0.946,
+                0.276
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.635,
+                0.28,
+                0.703,
+                0.294
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.634,
+                0.297,
+                0.946,
+                0.36
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>投资评级</td><td>优于大市(维持)</td></tr><tr><td>合理估值</td><td></td></tr><tr><td>收盘价</td><td>1458.49元</td></tr><tr><td>总市值/流通市值</td><td>1826424/1826424 百万元</td></tr><tr><td>52周最高价/最低价</td><td>1645.00/1322.01元</td></tr><tr><td>近3个月日均成交额</td><td>6551.18百万元</td></tr></table>"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.636,
+                0.364,
+                0.702,
+                0.378
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.642,
+                0.396,
+                0.941,
+                0.518
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.635,
+                0.525,
+                0.849,
+                0.536
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.635,
+                0.54,
+                0.732,
+                0.554
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.557,
+                0.943,
+                0.578
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.578,
+                0.946,
+                0.599
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.598,
+                0.946,
+                0.619
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.618,
+                0.944,
+                0.639
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.634,
+                0.638,
+                0.943,
+                0.66
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.054,
+                0.936,
+                0.357,
+                0.948
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.134,
+                0.021,
+                0.23,
+                0.039
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.136,
+                0.041,
+                0.227,
+                0.047
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.019,
+                0.135,
+                0.047
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.682,
+                0.03,
+                0.937,
+                0.044
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.051,
+                0.084,
+                0.43,
+                0.114
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.894,
+                0.088,
+                0.985,
+                0.109
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.051,
+                0.12,
+                0.703,
+                0.145
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.051,
+                0.181,
+                0.155,
+                0.205
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.208,
+                0.603,
+                0.219
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.222,
+                0.603,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.234,
+                0.603,
+                0.245
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.248,
+                0.603,
+                0.259
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.261,
+                0.603,
+                0.271
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.273,
+                0.6,
+                0.285
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.287,
+                0.6,
+                0.298
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.059,
+                0.3,
+                0.316,
+                0.311
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.321,
+                0.603,
+                0.328
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.33,
+                0.602,
+                0.34
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.343,
+                0.603,
+                0.354
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.357,
+                0.603,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.369,
+                0.602,
+                0.38
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.382,
+                0.602,
+                0.393
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.395,
+                0.602,
+                0.405
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.408,
+                0.493,
+                0.419
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.422,
+                0.071,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.091,
+                0.421,
+                0.603,
+                0.433
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.092,
+                0.434,
+                0.603,
+                0.445
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.092,
+                0.447,
+                0.602,
+                0.459
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.092,
+                0.46,
+                0.603,
+                0.472
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.091,
+                0.474,
+                0.602,
+                0.485
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.486,
+                0.385,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.503,
+                0.603,
+                0.514
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.516,
+                0.603,
+                0.527
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.529,
+                0.603,
+                0.54
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.542,
+                0.602,
+                0.553
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.555,
+                0.602,
+                0.566
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.568,
+                0.602,
+                0.579
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.582,
+                0.603,
+                0.593
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.595,
+                0.603,
+                0.605
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.608,
+                0.603,
+                0.619
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.62,
+                0.603,
+                0.631
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.634,
+                0.466,
+                0.645
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.65,
+                0.602,
+                0.661
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.664,
+                0.603,
+                0.675
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.676,
+                0.603,
+                0.688
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.056,
+                0.689,
+                0.598,
+                0.701
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.703,
+                0.603,
+                0.714
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.716,
+                0.597,
+                0.727
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.729,
+                0.573,
+                0.74
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.059,
+                0.746,
+                0.537,
+                0.757
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.909,
+                0.264,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.429,
+                0.909,
+                0.602,
+                0.914
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.639,
+                0.186,
+                0.799,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.637,
+                0.207,
+                0.777,
+                0.224
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.638,
+                0.231,
+                0.753,
+                0.24
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.791,
+                0.231,
+                0.904,
+                0.24
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.79,
+                0.243,
+                0.866,
+                0.251
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.637,
+                0.265,
+                0.726,
+                0.274
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.79,
+                0.266,
+                0.879,
+                0.274
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.637,
+                0.254,
+                0.942,
+                0.263
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.638,
+                0.281,
+                0.704,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.637,
+                0.365,
+                0.704,
+                0.378
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.64,
+                0.527,
+                0.845,
+                0.534
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.638,
+                0.542,
+                0.732,
+                0.554
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.643,
+                0.559,
+                0.94,
+                0.568
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.638,
+                0.57,
+                0.753,
+                0.578
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.644,
+                0.58,
+                0.942,
+                0.588
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.639,
+                0.59,
+                0.807,
+                0.597
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.643,
+                0.599,
+                0.941,
+                0.608
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.638,
+                0.61,
+                0.753,
+                0.618
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.643,
+                0.619,
+                0.941,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.638,
+                0.63,
+                0.775,
+                0.638
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.643,
+                0.639,
+                0.938,
+                0.648
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.639,
+                0.65,
+                0.83,
+                0.657
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.059,
+                0.938,
+                0.354,
+                0.947
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.097,
+                0.05,
+                0.27,
+                0.081
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.796,
+                0.059,
+                0.907,
+                0.075
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.091,
+                0.106,
+                0.441,
+                0.121
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.095,
+                0.124,
+                0.485,
+                0.298
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.894,
+                0.929,
+                0.907,
+                0.941
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.093,
+                0.306,
+                0.381,
+                0.32
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.504,
+                0.106,
+                0.852,
+                0.121
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.507,
+                0.124,
+                0.903,
+                0.299
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.505,
+                0.306,
+                0.792,
+                0.32
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.092,
+                0.343,
+                0.395,
+                0.357
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.096,
+                0.36,
+                0.487,
+                0.533
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.093,
+                0.543,
+                0.38,
+                0.556
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.504,
+                0.343,
+                0.867,
+                0.357
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.507,
+                0.36,
+                0.903,
+                0.532
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.504,
+                0.543,
+                0.792,
+                0.556
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.095,
+                0.579,
+                0.242,
+                0.593
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.093,
+                0.594,
+                0.905,
+                0.736
+            ],
+            "angle": 0,
+            "content": "<table><tr><td rowspan=\"2\">项目</td><td colspan=\"3\">原预测(调整前)</td><td colspan=\"2\">现预测(调整后)</td><td colspan=\"2\">调整幅度</td></tr><tr><td>2025A</td><td>2026E</td><td>2027E</td><td>2026E</td><td>2027E</td><td>2026E</td><td>2027E</td></tr><tr><td>营业收入(百万元)</td><td>172,054</td><td>177,612</td><td>187,493</td><td>178,496</td><td>188,235</td><td>0.5%</td><td>0.4%</td></tr><tr><td>收入同比增速%</td><td>-1.20%</td><td>3.23%</td><td>5.56%</td><td>3.74%</td><td>5.46%</td><td>0.51pcts</td><td>-0.11pcts</td></tr><tr><td>毛利率%</td><td>91.34%</td><td>90.58%</td><td>90.44%</td><td>90.08%</td><td>89.85%</td><td>-0.5pcts</td><td>-0.59pcts</td></tr><tr><td>销售费用率%</td><td>4.22%</td><td>4.20%</td><td>4.00%</td><td>4.25%</td><td>4.00%</td><td>0.05pcts</td><td>0pcts</td></tr><tr><td>归母净利润(百万元)</td><td>82,320</td><td>84,658</td><td>90,356</td><td>83,979</td><td>89,481</td><td>-0.8%</td><td>-1.0%</td></tr><tr><td>归母净利润同比增速%</td><td>-4.53%</td><td>2.84%</td><td>6.73%</td><td>2.01%</td><td>6.55%</td><td>-0.83pcts</td><td>-0.18pcts</td></tr><tr><td>归母净利率%</td><td>47.85%</td><td>47.66%</td><td>48.19%</td><td>47.05%</td><td>47.54%</td><td>-0.62pcts</td><td>-0.65pcts</td></tr><tr><td>EPS(元)</td><td>65.74</td><td>67.60</td><td>72.15</td><td>67.06</td><td>71.46</td><td>-0.8%</td><td>-1.0%</td></tr></table>"
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.093,
+                0.739,
+                0.354,
+                0.752
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.095,
+                0.776,
+                0.242,
+                0.789
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.095,
+                0.791,
+                0.906,
+                0.905
+            ],
+            "angle": 0,
+            "content": "<table><tr><td rowspan=\"2\">公司代码</td><td rowspan=\"2\">公司名称</td><td rowspan=\"2\">投资评级</td><td rowspan=\"2\">收盘价(元)2026/4/24</td><td rowspan=\"2\">总市值(亿元)2026/4/24</td><td colspan=\"2\">归母净利润(亿元)</td><td colspan=\"2\">PE</td></tr><tr><td>2025A/E</td><td>2026E</td><td>2025A/E</td><td>2026E</td></tr><tr><td>600519.SH</td><td>贵州茅台</td><td>优于大市</td><td>1,458.5</td><td>18,264.2</td><td>823.2</td><td>839.8</td><td>22.2</td><td>21.7</td></tr><tr><td>000858.SZ</td><td>五粮液</td><td>优于大市</td><td>101.3</td><td>3,930.9</td><td>256.45</td><td>262.2</td><td>15.3</td><td>15.0</td></tr><tr><td>000568.SZ</td><td>泸州老窖</td><td>优于大市</td><td>102.6</td><td>1,510.7</td><td>117.83</td><td>121.2</td><td>12.8</td><td>12.5</td></tr><tr><td>600809.SH</td><td>山西汾酒</td><td>优于大市</td><td>142.0</td><td>1,731.7</td><td>122.46</td><td>124.5</td><td>14.1</td><td>13.9</td></tr><tr><td>002304.SZ</td><td>洋河股份</td><td>中性</td><td>49.9</td><td>751.3</td><td>36.91</td><td>41.6</td><td>20.4</td><td>18.1</td></tr><tr><td>000799.SZ</td><td>酒鬼酒</td><td>中性</td><td>42.9</td><td>139.4</td><td>0.14</td><td>0.8</td><td>967.2</td><td>173.5</td></tr></table>"
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.09,
+                0.927,
+                0.392,
+                0.94
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.173,
+                0.053,
+                0.268,
+                0.071
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.175,
+                0.073,
+                0.267,
+                0.08
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.097,
+                0.05,
+                0.174,
+                0.078
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.797,
+                0.059,
+                0.905,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.109,
+                0.437,
+                0.119
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.895,
+                0.93,
+                0.905,
+                0.941
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.309,
+                0.376,
+                0.318
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.507,
+                0.109,
+                0.849,
+                0.119
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.508,
+                0.309,
+                0.787,
+                0.317
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.345,
+                0.392,
+                0.356
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.545,
+                0.376,
+                0.553
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.507,
+                0.345,
+                0.863,
+                0.356
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.508,
+                0.545,
+                0.788,
+                0.553
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.099,
+                0.581,
+                0.239,
+                0.591
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.741,
+                0.349,
+                0.75
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.097,
+                0.777,
+                0.24,
+                0.789
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.929,
+                0.389,
+                0.938
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "page_number",
+            "bbox": [
+                0.894,
+                0.929,
+                0.907,
+                0.941
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.098,
+                0.05,
+                0.27,
+                0.081
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.795,
+                0.059,
+                0.907,
+                0.075
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.096,
+                0.1,
+                0.905,
+                0.182
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>600702.SH</td><td>舍得酒业</td><td>优于大市</td><td>45.5</td><td>151.5</td><td>2.23</td><td>3.8</td><td>68.0</td><td>40.2</td></tr><tr><td>000596.SZ</td><td>古井贡酒</td><td>优于大市</td><td>109.5</td><td>518.3</td><td>44.19</td><td>47.0</td><td>11.7</td><td>11.0</td></tr><tr><td>603369.SH</td><td>今世缘</td><td>优于大市</td><td>26.7</td><td>332.3</td><td>27.46</td><td>29.0</td><td>12.1</td><td>11.4</td></tr><tr><td>603198.SH</td><td>迎驾贡酒</td><td>优于大市</td><td>39.9</td><td>318.8</td><td>19.86</td><td>21.0</td><td>16.1</td><td>15.2</td></tr><tr><td>603589.SH</td><td>口子窖</td><td>中性</td><td>24.8</td><td>148.2</td><td>6.73</td><td>8.2</td><td>22.0</td><td>18.1</td></tr><tr><td>603919.SH</td><td>金徽酒</td><td>优于大市</td><td>18.5</td><td>93.6</td><td>3.54</td><td>3.7</td><td>26.4</td><td>25.6</td></tr></table>",
+            "cell_merge": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.091,
+                0.186,
+                0.631,
+                0.199
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.281,
+                0.249,
+                0.376,
+                0.267
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.279,
+                0.277,
+                0.907,
+                0.294
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.09,
+                0.927,
+                0.392,
+                0.94
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.895,
+                0.93,
+                0.905,
+                0.94
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.173,
+                0.053,
+                0.268,
+                0.071
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.175,
+                0.073,
+                0.267,
+                0.08
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.051,
+                0.174,
+                0.078
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.798,
+                0.059,
+                0.905,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.188,
+                0.625,
+                0.197
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.282,
+                0.248,
+                0.375,
+                0.269
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.287,
+                0.28,
+                0.903,
+                0.291
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.929,
+                0.389,
+                0.938
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.097,
+                0.05,
+                0.27,
+                0.082
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.796,
+                0.059,
+                0.907,
+                0.075
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.092,
+                0.102,
+                0.316,
+                0.127
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.09,
+                0.142,
+                0.493,
+                0.512
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>资产负债表(百万元)</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td><td>2028E</td></tr><tr><td>现金及现金等价物</td><td>186483</td><td>150787</td><td>169028</td><td>186549</td><td>199909</td></tr><tr><td>应收款项</td><td>2033</td><td>39</td><td>40</td><td>43</td><td>46</td></tr><tr><td>存货净额</td><td>54343</td><td>61427</td><td>64324</td><td>68598</td><td>73415</td></tr><tr><td>其他流动资产</td><td>7407</td><td>13394</td><td>13896</td><td>14654</td><td>15797</td></tr><tr><td>流动资产合计</td><td>251727</td><td>252519</td><td>274160</td><td>296716</td><td>316039</td></tr><tr><td>固定资产</td><td>24021</td><td>24960</td><td>25554</td><td>24909</td><td>24751</td></tr><tr><td>无形资产及其他</td><td>8850</td><td>8686</td><td>8338</td><td>7991</td><td>7643</td></tr><tr><td>投资性房地产</td><td>14347</td><td>17523</td><td>17523</td><td>17523</td><td>17523</td></tr><tr><td>长期股权投资</td><td>0</td><td>147</td><td>147</td><td>147</td><td>147</td></tr><tr><td>资产总计</td><td>298945</td><td>303835</td><td>325722</td><td>347286</td><td>366104</td></tr><tr><td>短期借款及交易性金融负债</td><td>112</td><td>44</td><td>0</td><td>0</td><td>0</td></tr><tr><td>应付款项</td><td>3515</td><td>4007</td><td>4214</td><td>4469</td><td>4794</td></tr><tr><td>其他流动负债</td><td>52889</td><td>45559</td><td>49726</td><td>52326</td><td>55286</td></tr><tr><td>流动负债合计</td><td>56516</td><td>49610</td><td>53940</td><td>56796</td><td>60080</td></tr><tr><td>长期借款及应付债券</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>其他长期负债</td><td>417</td><td>265</td><td>265</td><td>265</td><td>265</td></tr><tr><td>长期负债合计</td><td>417</td><td>265</td><td>265</td><td>265</td><td>265</td></tr><tr><td>负债合计</td><td>56933</td><td>49876</td><td>54205</td><td>57061</td><td>60345</td></tr><tr><td>少数股东权益</td><td>8905</td><td>9321</td><td>10083</td><td>10895</td><td>11780</td></tr><tr><td>股东权益</td><td>233106</td><td>244638</td><td>261434</td><td>279330</td><td>293979</td></tr><tr><td>负债和股东权益总计</td><td>298945</td><td>303835</td><td>325722</td><td>347286</td><td>366104</td></tr></table>"
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.089,
+                0.527,
+                0.492,
+                0.784
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>关键财务与估值指标</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td><td>2028E</td></tr><tr><td>每股收益</td><td>68.64</td><td>65.74</td><td>67.06</td><td>71.46</td><td>77.99</td></tr><tr><td>每股红利</td><td>56.48</td><td>53.70</td><td>53.65</td><td>57.16</td><td>66.29</td></tr><tr><td>每股净资产</td><td>185.56</td><td>195.36</td><td>208.77</td><td>223.06</td><td>234.76</td></tr><tr><td>ROIC</td><td>77.5%</td><td>70.9%</td><td>61.6%</td><td>58.7%</td><td>61.2%</td></tr><tr><td>ROE</td><td>37.0%</td><td>33.6%</td><td>32.1%</td><td>32.0%</td><td>33.2%</td></tr><tr><td>毛利率</td><td>92.1%</td><td>91.3%</td><td>90.1%</td><td>89.8%</td><td>90.0%</td></tr><tr><td>EBIT Margin</td><td>67.9%</td><td>66.3%</td><td>64.3%</td><td>64.4%</td><td>65.1%</td></tr><tr><td>EBITDA Margin</td><td>69.0%</td><td>67.6%</td><td>65.9%</td><td>65.9%</td><td>66.6%</td></tr><tr><td>收入增长</td><td>15.7%</td><td>-1.2%</td><td>3.7%</td><td>5.5%</td><td>7.8%</td></tr><tr><td>净利润增长率</td><td>15.4%</td><td>-4.5%</td><td>2.0%</td><td>6.6%</td><td>9.1%</td></tr><tr><td>资产负债率</td><td>22.0%</td><td>19.5%</td><td>19.7%</td><td>19.6%</td><td>19.7%</td></tr><tr><td>股息率</td><td>3.9%</td><td>3.7%</td><td>3.7%</td><td>3.9%</td><td>4.5%</td></tr><tr><td>P/E</td><td>21.2</td><td>22.2</td><td>21.7</td><td>20.4</td><td>18.7</td></tr><tr><td>P/B</td><td>7.9</td><td>7.5</td><td>7.0</td><td>6.5</td><td>6.2</td></tr><tr><td>EV/EBITDA</td><td>15.7</td><td>16.1</td><td>16.0</td><td>15.2</td><td>14.0</td></tr></table>"
+        },
+        {
+            "type": "image_footnote",
+            "bbox": [
+                0.092,
+                0.788,
+                0.322,
+                0.8
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.507,
+                0.142,
+                0.908,
+                0.439
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>利润表(百万元)</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td><td>2028E</td></tr><tr><td>营业收入</td><td>174144</td><td>172054</td><td>178496</td><td>188235</td><td>202916</td></tr><tr><td>营业成本</td><td>13789</td><td>14892</td><td>17708</td><td>19111</td><td>20299</td></tr><tr><td>营业税金及附加</td><td>26926</td><td>27354</td><td>29095</td><td>30682</td><td>32264</td></tr><tr><td>销售费用</td><td>5639</td><td>7253</td><td>7586</td><td>7529</td><td>7914</td></tr><tr><td>管理费用</td><td>9316</td><td>8320</td><td>9094</td><td>9571</td><td>10189</td></tr><tr><td>研发费用</td><td>218</td><td>190</td><td>197</td><td>208</td><td>224</td></tr><tr><td>财务费用</td><td>(1470)</td><td>(815)</td><td>(2206)</td><td>(3556)</td><td>(3865)</td></tr><tr><td>投资收益</td><td>9</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>资产减值及公允价值变动</td><td>61</td><td>76</td><td>3</td><td>0</td><td>0</td></tr><tr><td>其他收入</td><td>(325)</td><td>(317)</td><td>(197)</td><td>(208)</td><td>(224)</td></tr><tr><td>营业利润</td><td>119689</td><td>114809</td><td>117025</td><td>124689</td><td>135891</td></tr><tr><td>营业外净收支</td><td>(50)</td><td>(54)</td><td>(54)</td><td>(54)</td><td>(54)</td></tr><tr><td>利润总额</td><td>119639</td><td>114755</td><td>116971</td><td>124635</td><td>135837</td></tr><tr><td>所得税费用</td><td>30304</td><td>29445</td><td>29945</td><td>31907</td><td>34638</td></tr><tr><td>少数股东损益</td><td>3107</td><td>2990</td><td>3048</td><td>3248</td><td>3540</td></tr><tr><td>归属于母公司净利润</td><td>86228</td><td>82320</td><td>83979</td><td>89481</td><td>97659</td></tr><tr><td>现金流量表(百万元)</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td><td>2028E</td></tr></table>"
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.507,
+                0.434,
+                0.908,
+                0.785
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>现金流量表(百万元)</td><td>2024</td><td>2025</td><td>2026E</td><td>2027E</td><td>2028E</td></tr><tr><td>净利润</td><td>86228</td><td>82320</td><td>83979</td><td>89481</td><td>97659</td></tr><tr><td>资产减值准备</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>折旧摊销</td><td>1970</td><td>2183</td><td>2757</td><td>2992</td><td>3150</td></tr><tr><td>公允价值变动损失</td><td>(61)</td><td>(76)</td><td>(3)</td><td>0</td><td>0</td></tr><tr><td>财务费用</td><td>(1470)</td><td>(815)</td><td>(2206)</td><td>(3556)</td><td>(3865)</td></tr><tr><td>营运资本变动</td><td>(3240)</td><td>(21243)</td><td>974</td><td>(2179)</td><td>(2679)</td></tr><tr><td>其它</td><td>550</td><td>548</td><td>762</td><td>812</td><td>885</td></tr><tr><td>经营活动现金流</td><td>85448</td><td>63731</td><td>88469</td><td>91106</td><td>99015</td></tr><tr><td>资本开支</td><td>0</td><td>(2908)</td><td>(3000)</td><td>(2000)</td><td>(2644)</td></tr><tr><td>其它投资现金流</td><td>(22692)</td><td>2679</td><td>99096</td><td>0</td><td>0</td></tr><tr><td>投资活动现金流</td><td>(22692)</td><td>(376)</td><td>96096</td><td>(2000)</td><td>(2644)</td></tr><tr><td>权益性融资</td><td>(1)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>负债净变化</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>支付股利、利息</td><td>(70951)</td><td>(67242)</td><td>(67183)</td><td>(71585)</td><td>(83010)</td></tr><tr><td>其它融资现金流</td><td>69373</td><td>63523</td><td>(44)</td><td>0</td><td>0</td></tr><tr><td>融资活动现金流</td><td>(72530)</td><td>(70960)</td><td>(67227)</td><td>(71585)</td><td>(83010)</td></tr><tr><td>现金净变动</td><td>(9774)</td><td>(7605)</td><td>117338</td><td>17521</td><td>13360</td></tr><tr><td>货币资金的期初余额</td><td>69070</td><td>59296</td><td>51691</td><td>169028</td><td>186549</td></tr><tr><td>货币资金的期末余额</td><td>59296</td><td>51691</td><td>169028</td><td>186549</td><td>199909</td></tr><tr><td>企业自由现金流</td><td>0</td><td>62813</td><td>86154</td><td>88936</td><td>96186</td></tr><tr><td>权益自由现金流</td><td>0</td><td>126336</td><td>87751</td><td>91582</td><td>99065</td></tr></table>"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.894,
+                0.929,
+                0.907,
+                0.94
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.09,
+                0.927,
+                0.391,
+                0.94
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.173,
+                0.053,
+                0.268,
+                0.071
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.175,
+                0.073,
+                0.267,
+                0.079
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.05,
+                0.174,
+                0.078
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.797,
+                0.059,
+                0.905,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.102,
+                0.314,
+                0.127
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.79,
+                0.317,
+                0.797
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.895,
+                0.93,
+                0.906,
+                0.94
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.929,
+                0.388,
+                0.938
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.097,
+                0.05,
+                0.27,
+                0.082
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.795,
+                0.059,
+                0.907,
+                0.075
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.092,
+                0.112,
+                0.221,
+                0.136
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.091,
+                0.151,
+                0.203,
+                0.168
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.182,
+                0.906,
+                0.23
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.092,
+                0.242,
+                0.267,
+                0.259
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.091,
+                0.264,
+                0.906,
+                0.418
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>投资评级标准</td><td>类别</td><td>级别</td><td>说明</td></tr><tr><td rowspan=\"7\">报告中投资建议所涉及的评级(如有)分为股票评级和行业评级(另有说明的除外)。评级标准为报告发布日后6到12个月内的相对市场表现,也即报告发布日后的6到12个月内公司股价(或行业指数)相对同期相关证券市场代表性指数的涨跌幅作为基准。A股市场以沪深300指数(000300.SH)作为基准;新三板市场以三板成指(899001.CSI)为基准;香港市场以恒生指数(HSI.HI)作为基准;美国市场以标普500指数(SPX.GI)或纳斯达克指数(IXIC.GI)为基准。</td><td rowspan=\"4\">股票投资评级</td><td>优于大市</td><td>股价表现优于市场代表性指数10%以上</td></tr><tr><td>中性</td><td>股价表现介于市场代表性指数±10%之间</td></tr><tr><td>弱于大市</td><td>股价表现弱于市场代表性指数10%以上</td></tr><tr><td>无评级</td><td>股价与市场代表性指数相比无明确观点</td></tr><tr><td rowspan=\"3\">行业投资评级</td><td>优于大市</td><td>行业指数表现优于市场代表性指数10%以上</td></tr><tr><td>中性</td><td>行业指数表现介于市场代表性指数±10%之间</td></tr><tr><td>弱于大市</td><td>行业指数表现弱于市场代表性指数10%以上</td></tr></table>"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.091,
+                0.431,
+                0.182,
+                0.448
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.455,
+                0.907,
+                0.487
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.09,
+                0.501,
+                0.906,
+                0.532
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.537,
+                0.907,
+                0.646
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.651,
+                0.908,
+                0.714
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.091,
+                0.726,
+                0.331,
+                0.743
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.749,
+                0.908,
+                0.843
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.847,
+                0.907,
+                0.895
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.173,
+                0.053,
+                0.268,
+                0.071
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.175,
+                0.073,
+                0.267,
+                0.079
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.05,
+                0.174,
+                0.078
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.798,
+                0.059,
+                0.905,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.09,
+                0.105,
+                0.222,
+                0.139
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.091,
+                0.15,
+                0.201,
+                0.171
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.185,
+                0.901,
+                0.195
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.199,
+                0.902,
+                0.211
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.215,
+                0.654,
+                0.227
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.242,
+                0.264,
+                0.26
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.431,
+                0.179,
+                0.449
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.458,
+                0.901,
+                0.468
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.472,
+                0.271,
+                0.484
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.504,
+                0.902,
+                0.515
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.091,
+                0.517,
+                0.142,
+                0.532
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.54,
+                0.9,
+                0.55
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.554,
+                0.901,
+                0.566
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.57,
+                0.902,
+                0.582
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.586,
+                0.902,
+                0.597
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.602,
+                0.901,
+                0.611
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.618,
+                0.9,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.633,
+                0.566,
+                0.643
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.654,
+                0.902,
+                0.663
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.67,
+                0.902,
+                0.679
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.684,
+                0.9,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.7,
+                0.705,
+                0.71
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.726,
+                0.327,
+                0.743
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.752,
+                0.902,
+                0.763
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.767,
+                0.902,
+                0.778
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.783,
+                0.901,
+                0.793
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.799,
+                0.902,
+                0.809
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.814,
+                0.902,
+                0.824
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.829,
+                0.368,
+                0.84
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.85,
+                0.902,
+                0.861
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.864,
+                0.902,
+                0.876
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.88,
+                0.406,
+                0.892
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.097,
+                0.05,
+                0.27,
+                0.082
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.795,
+                0.059,
+                0.907,
+                0.076
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.091,
+                0.114,
+                0.38,
+                0.142
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.171,
+                0.519,
+                0.234
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.254,
+                0.548,
+                0.317
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.089,
+                0.336,
+                0.49,
+                0.399
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.173,
+                0.053,
+                0.268,
+                0.071
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.175,
+                0.073,
+                0.267,
+                0.079
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.05,
+                0.174,
+                0.078
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.798,
+                0.059,
+                0.905,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.116,
+                0.374,
+                0.139
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.173,
+                0.136,
+                0.189
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.196,
+                0.512,
+                0.209
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.215,
+                0.417,
+                0.229
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.092,
+                0.255,
+                0.137,
+                0.273
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.277,
+                0.541,
+                0.292
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.298,
+                0.212,
+                0.313
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.338,
+                0.135,
+                0.354
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.361,
+                0.482,
+                0.374
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.38,
+                0.211,
+                0.395
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]
